@@ -1,30 +1,16 @@
-<h1 align="center">Hi 👋, I'm Bala Vighnesh Reddy</h1>
+<h1 align="center">Bala Vighnesh Reddy</h1>
 
-<div align="center">
+<p align="center">
+  <b>Machine Learning Engineer</b> at Aiverbalyze &nbsp;·&nbsp; speech recognition, LLM post-training with RL, LLM inference
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=600&color=ECEFF4&background=2E344000&center=true&vCenter=true&width=640&lines=Machine+Learning+Engineer+%40+Aiverbalyze;Speech+recognition+and+voice+agents;LLM+post-training+with+RL;LLM+inference+from+scratch)](https://makireddyvighnesh.github.io/)
-
-</div>
-
-<div align="center">
-  <a href="https://makireddyvighnesh.github.io/"><img src="https://img.shields.io/badge/website-%232E3440.svg?&style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://makireddyvighnesh.github.io/resume.pdf"><img src="https://img.shields.io/badge/resume-%232E3440.svg?&style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"></a>
-  <a href="https://www.linkedin.com/in/makireddy-bala-vighnesh-324278253"><img src="https://img.shields.io/badge/linkedin-%232E3440.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://huggingface.co/makireddyvighnesh"><img src="https://img.shields.io/badge/hugging_face-%232E3440.svg?&style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"></a>
-  <a href="mailto:makireddyvighnesh@gmail.com"><img src="https://img.shields.io/badge/email-%232E3440.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</div>
-
-<br>
-
-<table align="center">
-  <tr>
-    <td colspan="2"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Makireddyvighnesh&bg_color=2e3440&hide_border=true&point=false&line=88c0d0&radius=8&area=true&area_color=88c0d0&title_color=ffffff&color=ffffff" alt="Contribution graph"></td>
-  </tr>
-  <tr>
-    <td><img src="https://streak-stats.demolab.com?user=Makireddyvighnesh&theme=nord&hide_border=true" alt="GitHub streak"></td>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Makireddyvighnesh&theme=nord_dark" alt="Profile summary"></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://makireddyvighnesh.github.io/"><img src="https://img.shields.io/badge/Website-24292f?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://makireddyvighnesh.github.io/resume.pdf"><img src="https://img.shields.io/badge/Resume-24292f?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume"></a>
+  <a href="https://www.linkedin.com/in/makireddy-bala-vighnesh-324278253"><img src="https://img.shields.io/badge/LinkedIn-24292f?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://huggingface.co/makireddyvighnesh"><img src="https://img.shields.io/badge/Hugging_Face-24292f?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"></a>
+  <a href="mailto:makireddyvighnesh@gmail.com"><img src="https://img.shields.io/badge/Email-24292f?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ---
 
